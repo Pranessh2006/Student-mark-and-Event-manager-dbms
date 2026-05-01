@@ -98,3 +98,5 @@ This starts:
 - Deleting a student automatically removes related rows in `Student_Activity` and `Student_Event` via `ON DELETE CASCADE`.
 - Deleting an event automatically removes related rows in `Student_Event` via `ON DELETE CASCADE`.
 - Deleting an activity automatically removes related rows in `Student_Activity` via `ON DELETE CASCADE`.
+
+That's all
